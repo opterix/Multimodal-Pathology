@@ -15,7 +15,7 @@ En esta sección se encuentran los enlaces directos a los pilares de la investig
 | Documento | Enlace | Descripción |
 | :--- | :--- | :--- |
 | **Proyecto en OverLeaf** | [Ver Proyecto](https://www.overleaf.com/project/6b194b73e8afd428ce20b17d) | Proyecto donde se recopilan todos los archivos de texto para la presentación de nuestra tesis. |
-
+| **Código** | [Ver Código]() | Codigo de nuestra tesis. |
 
 
 ---
